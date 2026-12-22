@@ -1,6 +1,3 @@
-Aqui está uma versão mais moderna, clara e convidativa para o seu README no GitHub:
-
-```markdown
 # 🎬 HrtecTools
 
 **A extensão CEP nativa que acelera o seu fluxo de trabalho no Adobe Premiere Pro (Windows).**
@@ -40,4 +37,3 @@ O HrtecTools reúne em um só lugar as ferramentas que você usa todo dia para e
 
 - **Sistema operacional:** Windows
 - **Software:** Adobe Premiere Pro
-```
